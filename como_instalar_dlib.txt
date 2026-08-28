@@ -1,0 +1,62 @@
+Como instalar a biblioteca dlib (passo a passo)
+===============================================
+
+Esta biblioteca é necessária para rodar o notebook de reconhecimento facial deste projeto.
+Siga o guia de acordo com seu sistema operacional:
+
+------------------------------------------------
+
+1) INSTALAÇÃO NO GOOGLE COLAB
+
+- Simplesmente adicione no início do seu notebook a linha:
+  !pip install dlib
+
+------------------------------------------------
+
+2) INSTALAÇÃO NO WINDOWS (RECOMENDADO: ANACONDA)
+
+a) Baixe e instale o Anaconda:
+   https://www.anaconda.com/products/distribution
+
+b) Abra o "Anaconda Prompt" e digite:
+   conda install -c conda-forge dlib
+
+c) Pronto! O dlib estará disponível no seu ambiente.
+
+------------------------------------------------
+
+3) INSTALAÇÃO NO WINDOWS (USUÁRIOS AVANÇADOS - VIA PIP)
+
+ATENÇÃO: É necessário ter CMake e Visual Studio Build Tools com suporte a C++ instalados!
+
+a) Instale o [CMake](https://cmake.org/download/) e adicione ao PATH durante a instalação.
+b) Instale o Visual Studio Community (https://visualstudio.microsoft.com/pt-br/downloads/) marcando o "Desenvolvimento para desktop com C++".
+c) Abra o Prompt de Comando e digite:
+   pip install dlib
+
+Se houver erro, prefira usar o Anaconda!
+
+------------------------------------------------
+
+4) INSTALAÇÃO NO LINUX (UBUNTU/DEBIAN)
+
+a) Instale os pré-requisitos:
+   sudo apt update
+   sudo apt install build-essential cmake
+   sudo apt install libopenblas-dev liblapack-dev
+   sudo apt install libx11-dev libgtk-3-dev
+
+b) Instale o dlib:
+   pip install dlib
+
+------------------------------------------------
+
+5) PROBLEMAS COM TAMANHO DE ARQUIVO NO SIG
+
+Os arquivos de modelo .dat não foram enviados junto devido ao limite de 10MB do SIG/UEMA.
+Baixe manualmente pelos links do README e coloque na mesma pasta do notebook.
+
+------------------------------------------------
+
+Para mais detalhes, consulte: https://pypi.org/project/dlib/ ou https://dlib.net/
+
